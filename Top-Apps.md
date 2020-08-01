@@ -13,7 +13,8 @@
 
 ## AdBlocker
 - [AFWall+ (ROOT)](https://f-droid.org/de/packages/dev.ukanth.ufirewall/)
-- [Blokada v4 (ad blocker)](https://f-droid.org/de/packages/org.blokada.alarm/)
+- **[Blokada v4 (ad blocker)](https://f-droid.org/de/packages/org.blokada.alarm/)**: Blokada bewahrt Ihren Datentarif auf und beschleunigt Ihr Gerät, indem es verhindert, dass unnötige Inhalte heruntergeladen und angezeigt werden. Es funktioniert in allen Ihren Anwendungen, nicht nur im Browser. Es erfordert keine Root- oder komplizierte Einrichtung, es unterstützt sowohl WiFi als auch mobile Netzwerke und ist völlig kostenlos.
+  - [Blokada: Werbung blocken und App-Verbindungen stoppen (Android)](https://youtu.be/H8Z2M2Qecz4)
 - [Pi-hole Droid](https://f-droid.org/en/packages/friimaind.piholedroid/)
 - [NetGuard](https://f-droid.org/de/packages/eu.faircode.netguard/)
 - **[Yet Another Call Blocker](https://f-droid.org/de/packages/dummydomain.yetanothercallblocker/)**: Eine einfache Anwendung zum Anrufschutz, mit der Sie vermeiden können, unerwünschte Anrufe entgegenzunehmen
@@ -32,9 +33,11 @@ unter Verwendung einer Offline-Telefonnummerndatenbank.
 * **[K-9 Mail](https://f-droid.org/de/packages/com.fsck.k9/)**: E-Mail-Client, der mehrere Konten, POP3, IMAP und Push IMAP unterstützt. Kann OpenPGP-Verschlüsselung durchführen, wenn OpenKeychain installiert ist. Einstellungen und Kontenkonfigurationen können exportiert werden, so dass sie leicht wieder importiert werden können, wenn Sie zwischen Paketen/Signaturen wechseln: Dazu muss bereits ein Dateimanager installiert sein.
   - [E-Mail-App K-9 Mail einrichten: So geht's! (Android)](https://youtu.be/q2HSF_6_8DQ)
 
+## Tastatur
+* [AnySoftKeyboard](#)
+  - [Tastatur-Apps: Was sie über euch erfahren und welche App wir empfehlen](https://youtu.be/8JpgQ3HLgzs)
 
-## Grundapps
-* AnySoftKeyboard
+...
 
 * Jitsi Meet.
 * Öffi
