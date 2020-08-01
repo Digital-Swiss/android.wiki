@@ -10,7 +10,7 @@
 ### AdBlocker
 - [AFWall+](https://f-droid.org/de/packages/dev.ukanth.ufirewall/)
 - [Blokada v4 (ad blocker)](https://f-droid.org/de/packages/org.blokada.alarm/)
-- ![Pi-hole Droid](https://f-droid.org/repo/icons-640/friimaind.piholedroid.10004.png)[Pi-hole Droid](https://f-droid.org/en/packages/friimaind.piholedroid/)
+- [Pi-hole Droid](https://f-droid.org/en/packages/friimaind.piholedroid/)
 - [NetGuard](https://f-droid.org/de/packages/eu.faircode.netguard/)
 
 ### Chat/Messenger
