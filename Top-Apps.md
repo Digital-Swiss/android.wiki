@@ -1,7 +1,7 @@
 ## App Stores
 
 - [F-Droid](https://f-droid.org/de/)
-- [F-Droid Privileged Extension (ROOT)](https://f-droid.org/de/packages/org.fdroid.fdroid.privileged/)
+- **[F-Droid Privileged Extension (ROOT)](https://f-droid.org/de/packages/org.fdroid.fdroid.privileged/)**: Die F-Droid-App kann Systemprivilegien und Berechtigungen nutzen, die eine selbständige Installation, Aktualisierung oder Entfernung von Anwendungen ermöglichen. Der einzige Weg, solche Sonderrechte zu erhalten, führt über eine Installation als System-App.
 - [Aurora Store](https://f-droid.org/de/packages/com.aurora.store/)
 - [Aurora Droid](https://f-droid.org/de/packages/com.aurora.adroid/)
 
