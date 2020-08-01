@@ -21,3 +21,17 @@
 - **[Antox](https://github.com/Antox/Antox)**:  Hier findest du [Clients](https://tox.chat/clients.html) und den [Blog](https://blog.tox.chat/). Press: https://www.itsec-tools.de/mobil/android/antox-tox-client-fuer-android/
 - [Briar](https://f-droid.org/de/packages/org.briarproject.briar.android/)
 - [Conversations](https://f-droid.org/packages/eu.siacs.conversations/)
+
+## Email
+* **[FairEmail](https://f-droid.org/de/packages/eu.faircode.email/)**: Voll ausgestatteter E-Mail-Client. Saubere intuitive Oberfläche. Mit Datenschutz.
+  - [FairEmail: Datensichere Mail-App kurz vorgestellt (Android)](https://mobilsicher.de/ratgeber/fairemail-datensichere-e-mail-app-kurz-vorgestellt)
+  - [Marcel Bokhorst von FairEmail: „Ein geschlossener Quellcode und Datenschutz passen nicht zusammen“](https://mobilsicher.de/ratgeber/fairemail-marcel-bokhorst-interview-de)
+* **[K-9 Mail](https://f-droid.org/de/packages/com.fsck.k9/)**: E-Mail-Client, der mehrere Konten, POP3, IMAP und Push IMAP unterstützt. Kann OpenPGP-Verschlüsselung durchführen, wenn OpenKeychain installiert ist. Einstellungen und Kontenkonfigurationen können exportiert werden, so dass sie leicht wieder importiert werden können, wenn Sie zwischen Paketen/Signaturen wechseln: Dazu muss bereits ein Dateimanager installiert sein.
+  - [E-Mail-App K-9 Mail einrichten: So geht's! (Android)](https://youtu.be/q2HSF_6_8DQ)
+
+
+## Grundapps
+* AnySoftKeyboard
+
+* Jitsi Meet.
+* Öffi
