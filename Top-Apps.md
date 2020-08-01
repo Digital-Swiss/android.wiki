@@ -6,7 +6,6 @@
   * [F-Droid: Verbraucherfreundlicher App-Store für Android](https://mobilsicher.de/ratgeber/verbraucherfreundlich-f-droid)
   * [So installieren Sie den App-Store F-Droid](https://mobilsicher.de/ratgeber/so-installieren-sie-den-app-store-f-droid)
   * [Das sind die besten 30 Apps aus dem F-Droid-Store (Android)](https://youtu.be/VScZqmcEPYI)
-
 - **[F-Droid Privileged Extension (ROOT)](https://f-droid.org/de/packages/org.fdroid.fdroid.privileged/)**: Die F-Droid-App kann Systemprivilegien und Berechtigungen nutzen, die eine selbständige Installation, Aktualisierung oder Entfernung von Anwendungen ermöglichen. Der einzige Weg, solche Sonderrechte zu erhalten, führt über eine Installation als System-App.
 - **[Aurora Store](https://f-droid.org/de/packages/com.aurora.store/)**: Aurora Store ist eine Alternative zu Googles Play Store, mit einem eleganten Design. Mit Aurora können Sie Apps herunterladen, bestehende Apps aktualisieren, nach Apps suchen, Details über In-App-Tracker erhalten, Ihren Standort fälschen und vieles mehr.
 - **[Aurora Droid](https://f-droid.org/de/packages/com.aurora.adroid/)**: Eine Alternative zur Standard-F-Droid-Anwendung mit einer intuitiven Benutzeroberfläche und mehreren großartigen Funktionen, wie zum Beispiel:
@@ -17,10 +16,8 @@
   - Ältere Versionen - Ermöglicht das Herunterladen alter Versionen
   - Listet Architekturen (arm, arm64 ...) und minimale Android-Versionen
 
-
-Übersetzt mit www.DeepL.com/Translator (kostenlose Version)
-
 ## AdBlocker
+
 - **[AFWall+ (ROOT)](https://f-droid.org/de/packages/dev.ukanth.ufirewall/)**: Firewall (iptables-Frontend), basierend auf DroidWall, die nicht mehr weiterentwickelt wird. Eine bezahlte "Donate"-Version mit mehr Funktionen, die sie innerhalb der App beworben hat.
 - **[Blokada v4 (ad blocker)](https://f-droid.org/de/packages/org.blokada.alarm/)**: Blokada bewahrt Ihren Datentarif auf und beschleunigt Ihr Gerät, indem es verhindert, dass unnötige Inhalte heruntergeladen und angezeigt werden. Es funktioniert in allen Ihren Anwendungen, nicht nur im Browser. Es erfordert keine Root- oder komplizierte Einrichtung, es unterstützt sowohl WiFi als auch mobile Netzwerke und ist völlig kostenlos.
   - [Blokada: Werbung blocken und App-Verbindungen stoppen (Android)](https://youtu.be/H8Z2M2Qecz4)
@@ -30,12 +27,13 @@
 unter Verwendung einer Offline-Telefonnummerndatenbank.
 
 ## Chat/Messenger
+
 - **[Antox](https://github.com/Antox/Antox)**:  Hier findest du [Clients](https://tox.chat/clients.html) und den [Blog](https://blog.tox.chat/). Press: https://www.itsec-tools.de/mobil/android/antox-tox-client-fuer-android/
 - **[Briar](https://f-droid.org/de/packages/org.briarproject.briar.android/)**: Briar ist eine Messaging-App für Aktivisten, Journalisten und alle anderen, die eine sichere, einfache und robuste Art der Kommunikation benötigen. Im Gegensatz zu herkömmlichen Messaging-Tools wie E-Mail, Twitter oder Telegramm ist Briar nicht auf einen zentralen Server angewiesen - die Nachrichten werden direkt zwischen den Geräten der Benutzer synchronisiert. Wenn das Internet ausfällt, kann Briar über Bluetooth oder Wi-Fi synchronisieren und so den Informationsfluss in einer Krise aufrechterhalten. Wenn das Internet verfügbar ist, kann Briar über das Tor-Netzwerk synchronisiert werden, wodurch Benutzer und ihre Beziehungen vor Überwachung geschützt werden.
 - **[Conversations](https://f-droid.org/packages/eu.siacs.conversations/)**: Ein verschlüsselter, benutzerfreundlicher XMPP-Instant-Messaging-Client, optimiert für mobile Endgeräte.
 
-
 ## Email
+
 * **[FairEmail](https://f-droid.org/de/packages/eu.faircode.email/)**: Voll ausgestatteter E-Mail-Client. Saubere intuitive Oberfläche. Mit Datenschutz.
   - [FairEmail: Datensichere Mail-App kurz vorgestellt (Android)](https://mobilsicher.de/ratgeber/fairemail-datensichere-e-mail-app-kurz-vorgestellt)
   - [Marcel Bokhorst von FairEmail: „Ein geschlossener Quellcode und Datenschutz passen nicht zusammen“](https://mobilsicher.de/ratgeber/fairemail-marcel-bokhorst-interview-de)
@@ -43,6 +41,7 @@ unter Verwendung einer Offline-Telefonnummerndatenbank.
   - [E-Mail-App K-9 Mail einrichten: So geht's! (Android)](https://youtu.be/q2HSF_6_8DQ)
 
 ## Tastatur
+
 * [AnySoftKeyboard] ()
   - [Tastatur-Apps: Was sie über euch erfahren und welche App wir empfehlen](https://youtu.be/8JpgQ3HLgzs)
 
