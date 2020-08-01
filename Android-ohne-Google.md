@@ -1,4 +1,4 @@
-Wenn du Andriod verwendest, bekommst du Google automatisch mitgeliefert. Tracking inklusive. So wirst du die Datenkrake wieder los!
+Wenn du Android verwendest, bekommst du Google automatisch mitgeliefert. Tracking inklusive. So wirst du die Datenkrake wieder los!
 
 Wer A(ndroid) sagt, muss auch B(espitzelung) in Kauf nehmen? Nein! Egal, wie gerne Google deine Daten vermarktet, du musst nicht alles hinnehmen. Selbst mit dem Google-Betriebssystem kannst du den Datenhunger des Internetgiganten bremsen. Im Gegensatz zu Apple lässt Google in seinem Betriebssystem nämlich Alternativen zu. Aber bevor wir dir hier die Anleitung liefern, bekommst du einen kleinen Einblick in die Details
 
