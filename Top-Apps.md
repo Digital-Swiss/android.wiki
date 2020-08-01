@@ -16,6 +16,8 @@
 - [Blokada v4 (ad blocker)](https://f-droid.org/de/packages/org.blokada.alarm/)
 - [Pi-hole Droid](https://f-droid.org/en/packages/friimaind.piholedroid/)
 - [NetGuard](https://f-droid.org/de/packages/eu.faircode.netguard/)
+- **[Yet Another Call Blocker](https://f-droid.org/de/packages/dummydomain.yetanothercallblocker/)**: Eine einfache Anwendung zum Anrufschutz, mit der Sie vermeiden können, unerwünschte Anrufe entgegenzunehmen
+unter Verwendung einer Offline-Telefonnummerndatenbank.
 
 ## Chat/Messenger
 - **[Antox](https://github.com/Antox/Antox)**:  Hier findest du [Clients](https://tox.chat/clients.html) und den [Blog](https://blog.tox.chat/). Press: https://www.itsec-tools.de/mobil/android/antox-tox-client-fuer-android/
