@@ -1,12 +1,12 @@
 ## App Stores
 
 - [F-Droid](https://f-droid.org/de/)
-- [F-Droid Privileged Extension](https://f-droid.org/de/packages/org.fdroid.fdroid.privileged/)
+- [F-Droid Privileged Extension (ROOT)](https://f-droid.org/de/packages/org.fdroid.fdroid.privileged/)
 - [Aurora Store](https://f-droid.org/de/packages/com.aurora.store/)
 - [Aurora Droid](https://f-droid.org/de/packages/com.aurora.adroid/)
 
 ## AdBlocker
-- [AFWall+](https://f-droid.org/de/packages/dev.ukanth.ufirewall/)
+- [AFWall+ (ROOT)](https://f-droid.org/de/packages/dev.ukanth.ufirewall/)
 - [Blokada v4 (ad blocker)](https://f-droid.org/de/packages/org.blokada.alarm/)
 - [Pi-hole Droid](https://f-droid.org/en/packages/friimaind.piholedroid/)
 - [NetGuard](https://f-droid.org/de/packages/eu.faircode.netguard/)
