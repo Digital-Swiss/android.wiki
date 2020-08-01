@@ -9,14 +9,13 @@
 
 - **[F-Droid Privileged Extension (ROOT)](https://f-droid.org/de/packages/org.fdroid.fdroid.privileged/)**: Die F-Droid-App kann Systemprivilegien und Berechtigungen nutzen, die eine selbständige Installation, Aktualisierung oder Entfernung von Anwendungen ermöglichen. Der einzige Weg, solche Sonderrechte zu erhalten, führt über eine Installation als System-App.
 - **[Aurora Store](https://f-droid.org/de/packages/com.aurora.store/)**: Aurora Store ist eine Alternative zu Googles Play Store, mit einem eleganten Design. Mit Aurora können Sie Apps herunterladen, bestehende Apps aktualisieren, nach Apps suchen, Details über In-App-Tracker erhalten, Ihren Standort fälschen und vieles mehr.
-- **[Aurora Droid](https://f-droid.org/de/packages/com.aurora.adroid/)**: Eine Alternative zur Standard-F-Droid-Anwendung mit einer intuitiven Benutzeroberfläche und mehreren großartigen Funktionen, wie zum Beispiel
-
-- Viele Repositories sind aufgelistet und können aktiviert werden
-- Schönes Design - Entspricht den neuesten Richtlinien für Materialdesign
-- Leistungsstarker Download-Manager - Anhalten, Fortsetzen und erneutes - 
-- Herunterladen von Apps
-- Ältere Versionen - Ermöglicht das Herunterladen alter Versionen
-- Listet Architekturen (arm, arm64 ...) und minimale Android-Versionen
+- **[Aurora Droid](https://f-droid.org/de/packages/com.aurora.adroid/)**: Eine Alternative zur Standard-F-Droid-Anwendung mit einer intuitiven Benutzeroberfläche und mehreren großartigen Funktionen, wie zum Beispiel:
+  - Viele Repositories sind aufgelistet und können aktiviert werden
+  - Schönes Design - Entspricht den neuesten Richtlinien für Materialdesign
+  - Leistungsstarker Download-Manager - Anhalten, Fortsetzen und erneutes - 
+  - Herunterladen von Apps
+  - Ältere Versionen - Ermöglicht das Herunterladen alter Versionen
+  - Listet Architekturen (arm, arm64 ...) und minimale Android-Versionen
 
 
 Übersetzt mit www.DeepL.com/Translator (kostenlose Version)
