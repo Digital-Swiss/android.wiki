@@ -28,6 +28,8 @@ unter Verwendung einer Offline-Telefonnummerndatenbank.
 
 ## Chat/Messenger
 
+BECAUSE PRIVACY MATTERS: Chat/Messenger Apps unter [Secure Messaging Apps](https://www.securemessagingapps.com/) vergleichen.
+
 - **[Antox](https://github.com/Antox/Antox)**:  Hier findest du [Clients](https://tox.chat/clients.html) und den [Blog](https://blog.tox.chat/). Press: https://www.itsec-tools.de/mobil/android/antox-tox-client-fuer-android/
 - **[Briar](https://f-droid.org/de/packages/org.briarproject.briar.android/)**: Briar ist eine Messaging-App für Aktivisten, Journalisten und alle anderen, die eine sichere, einfache und robuste Art der Kommunikation benötigen. Im Gegensatz zu herkömmlichen Messaging-Tools wie E-Mail, Twitter oder Telegramm ist Briar nicht auf einen zentralen Server angewiesen - die Nachrichten werden direkt zwischen den Geräten der Benutzer synchronisiert. Wenn das Internet ausfällt, kann Briar über Bluetooth oder Wi-Fi synchronisieren und so den Informationsfluss in einer Krise aufrechterhalten. Wenn das Internet verfügbar ist, kann Briar über das Tor-Netzwerk synchronisiert werden, wodurch Benutzer und ihre Beziehungen vor Überwachung geschützt werden.
 - **[Conversations](https://f-droid.org/packages/eu.siacs.conversations/)**: Ein verschlüsselter, benutzerfreundlicher XMPP-Instant-Messaging-Client, optimiert für mobile Endgeräte.
